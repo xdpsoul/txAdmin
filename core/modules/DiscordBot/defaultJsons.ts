@@ -50,14 +50,9 @@ export const defaultEmbedConfigJson = JSON.stringify({
             "url": "{{serverJoinUrl}}"
         },
         {
-            "emoji": "1062339910654246964",
-            "label": "txAdmin Discord",
-            "url": "https://discord.gg/txAdmin"
-        },
-        {
-            "emoji": "🛡️",
-            "label": "LunaShield Hosting",
-            "url": "https://lunashield.cc/"
+            "emoji": "💙",
+            "label": "NobleHost.cc",
+            "url": "https://noblehost.cc/"
         },
     ].filter(Boolean)
 });
